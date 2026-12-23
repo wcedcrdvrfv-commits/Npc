@@ -18,7 +18,7 @@ function startBot() {
   const client = bedrock.createClient({
     host: 'Jujutsukaisenawaknin.aternos.me',
     port: 19123,
-    username: 'Jujutsu_Guardian',
+    username: 'Mamne3_alams',
     offline: true
   })
 
