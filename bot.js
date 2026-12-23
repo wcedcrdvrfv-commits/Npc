@@ -5,7 +5,7 @@ const app = express()
 const PORT = process.env.PORT || 8000
 
 app.get('/', (req, res) => {
-  res.send('Jujutsu AFK Bot is running!')
+  res.send('Mamne3_alams AFK Bot is running!')
 })
 
 app.listen(PORT, () => {
@@ -19,14 +19,16 @@ function startBot() {
     host: 'Jujutsukaisenawaknin.aternos.me',
     port: 19123,
     username: 'Mamne3_alams',
-    offline: true
+    offline: true,
+    connectTimeout: 10000,
+    skipPing: true
   })
 
   let antiAfkInterval
 
   client.on('spawn', () => {
     console.log('Bot joined the server successfully!')
-    
+
     antiAfkInterval = setInterval(() => {
       try {
         client.queue('text', {
